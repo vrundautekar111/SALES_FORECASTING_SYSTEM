@@ -1,6 +1,7 @@
 Sales Forecasting and Prediction System
 
 
+
 The Sales Forecasting and Prediction System is a machine learning project designed to analyze historical sales data and predict future sales trends. It uses Python, Flask, and Random Forest Regression to generate sales forecasts and present the results through an interactive web dashboard.
 
 The system helps users understand sales performance, identify trends, evaluate prediction accuracy, and make data-driven business decisions.
